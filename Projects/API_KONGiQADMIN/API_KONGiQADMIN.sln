@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35527.113 d17.12
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "API_KONGiQADMIN", "API_KONGiQADMIN\API_KONGiQADMIN.csproj", "{4F8EFE98-759D-4E79-A99E-B8E67B9F8CB8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BAL_KONGiQADMIN", "BAL_KONGiQADMIN\BAL_KONGiQADMIN.csproj", "{C4E0755D-F256-4E55-A274-17A50EAE228D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DAL_KONGiQADMIN", "DAL_KONGiQADMIN\DAL_KONGiQADMIN.csproj", "{9F11A5FC-749F-4528-AE80-08FF0A1FC350}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4F8EFE98-759D-4E79-A99E-B8E67B9F8CB8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4F8EFE98-759D-4E79-A99E-B8E67B9F8CB8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4F8EFE98-759D-4E79-A99E-B8E67B9F8CB8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4F8EFE98-759D-4E79-A99E-B8E67B9F8CB8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C4E0755D-F256-4E55-A274-17A50EAE228D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C4E0755D-F256-4E55-A274-17A50EAE228D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C4E0755D-F256-4E55-A274-17A50EAE228D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C4E0755D-F256-4E55-A274-17A50EAE228D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9F11A5FC-749F-4528-AE80-08FF0A1FC350}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9F11A5FC-749F-4528-AE80-08FF0A1FC350}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9F11A5FC-749F-4528-AE80-08FF0A1FC350}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9F11A5FC-749F-4528-AE80-08FF0A1FC350}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

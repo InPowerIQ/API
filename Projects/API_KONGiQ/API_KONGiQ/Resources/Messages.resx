@@ -1,0 +1,1139 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AccountNum" xml:space="preserve">
+    <value>Please enter the Account Number</value>
+  </data>
+  <data name="AccType" xml:space="preserve">
+    <value>Please select the Account Type</value>
+  </data>
+  <data name="ActiveflagError" xml:space="preserve">
+    <value>Please contact the System Administrator</value>
+  </data>
+  <data name="addamtrev" xml:space="preserve">
+    <value>Enter Additional Amount in numeric</value>
+  </data>
+  <data name="AddedStateOrLocal" xml:space="preserve">
+    <value>Tax has been added</value>
+  </data>
+  <data name="AddEEOC" xml:space="preserve">
+    <value>EEOC Job Categories has been added</value>
+  </data>
+  <data name="addlamt" xml:space="preserve">
+    <value>Additional Amount should not be more than 99999.99</value>
+  </data>
+  <data name="addlper" xml:space="preserve">
+    <value>Additional Percent should not be more than 100%</value>
+  </data>
+  <data name="AddNetwork" xml:space="preserve">
+    <value>NetWork has been added</value>
+  </data>
+  <data name="addpercent" xml:space="preserve">
+    <value>Please enter Additional Percent cannot exceed  100%</value>
+  </data>
+  <data name="addpercentrev" xml:space="preserve">
+    <value>Enter Additional Amount percentage in numeric</value>
+  </data>
+  <data name="Addplan" xml:space="preserve">
+    <value>Plan has been saved</value>
+  </data>
+  <data name="Address" xml:space="preserve">
+    <value>Please enter Home Address</value>
+  </data>
+  <data name="Address1" xml:space="preserve">
+    <value>Please enter the Address1</value>
+  </data>
+  <data name="allocateper" xml:space="preserve">
+    <value>Please enter Allocation Percentage</value>
+  </data>
+  <data name="allocatepercentrcv" xml:space="preserve">
+    <value>Enter numeric value</value>
+  </data>
+  <data name="allocpercent" xml:space="preserve">
+    <value>Allocation Percentage should not be more than 100%</value>
+  </data>
+  <data name="allowance" xml:space="preserve">
+    <value>Please enter the Allowance amount</value>
+  </data>
+  <data name="allowence" xml:space="preserve">
+    <value>Please enter the Allowance amount</value>
+  </data>
+  <data name="allowencerev" xml:space="preserve">
+    <value>Enter Allowance Amount in numeric </value>
+  </data>
+  <data name="AlreadyAddDec" xml:space="preserve">
+    <value>The selected Deduction has been added</value>
+  </data>
+  <data name="AlreadyAddDeduction" xml:space="preserve">
+    <value>The selected Deduction has been added</value>
+  </data>
+  <data name="AlreadyInserted" xml:space="preserve">
+    <value>Already saved</value>
+  </data>
+  <data name="AlreadyRecip" xml:space="preserve">
+    <value>Already Recipient added</value>
+  </data>
+  <data name="amount" xml:space="preserve">
+    <value>Please enter the amount only</value>
+  </data>
+  <data name="AmountNumber" xml:space="preserve">
+    <value>Please enter EE Amount in positive number</value>
+  </data>
+  <data name="Amt" xml:space="preserve">
+    <value>Please enter amount</value>
+  </data>
+  <data name="AnyMember" xml:space="preserve">
+    <value>Please select any one member</value>
+  </data>
+  <data name="BankName" xml:space="preserve">
+    <value>Please enter the Bank Name</value>
+  </data>
+  <data name="BDDCheckToUncheck" xml:space="preserve">
+    <value>Please confirm that direct deposits should be processed for this payroll.  Do you want to continue?</value>
+  </data>
+  <data name="BDDClientChecked" xml:space="preserve">
+    <value>This option cannot be changed.  Please contact Payroll Administrator.</value>
+  </data>
+  <data name="BDDClientCheckedLoad" xml:space="preserve">
+    <value>All employees will receive a live check for this payroll.</value>
+  </data>
+  <data name="BDDUncheckToCheck" xml:space="preserve">
+    <value>Please confirm that all employees should receive a live check for this payroll.   Do you want to continue?</value>
+  </data>
+  <data name="BenAlreadyAdded" xml:space="preserve">
+    <value>Already benefits added</value>
+  </data>
+  <data name="Benapplicable" xml:space="preserve">
+    <value>Beneficiaries is applicable for Life plan</value>
+  </data>
+  <data name="BeneficiariesExceed" xml:space="preserve">
+    <value>Beneficiaries cannot exceed 100%</value>
+  </data>
+  <data name="BeneficiariesSave" xml:space="preserve">
+    <value>Beneficiaries has been saved</value>
+  </data>
+  <data name="Beneficiariesupdate" xml:space="preserve">
+    <value>Bneficiaries has been updated</value>
+  </data>
+  <data name="BillFirstMessage" xml:space="preserve">
+    <value>All changes/terminations must be submitted no later than two business days prior to the last business day of the month in order to be reflected on the current bill.</value>
+  </data>
+  <data name="BillSecondMessage" xml:space="preserve">
+    <value>All changes/terminations received after this time will be reflected on the following month's bill.</value>
+  </data>
+  <data name="category" xml:space="preserve">
+    <value>Please select a Category</value>
+  </data>
+  <data name="CertificationName" xml:space="preserve">
+    <value>Please enter the Certification Name</value>
+  </data>
+  <data name="character" xml:space="preserve">
+    <value>Please enter the character</value>
+  </data>
+  <data name="CheckBoxStateOrLocal" xml:space="preserve">
+    <value>Need to check to insert values</value>
+  </data>
+  <data name="CheckOutDate" xml:space="preserve">
+    <value>Please enter Check Out date</value>
+  </data>
+  <data name="CheckOutDateCorrect" xml:space="preserve">
+    <value>CheckOut Date must be greater than Return Date</value>
+  </data>
+  <data name="City" xml:space="preserve">
+    <value>Please enter the City</value>
+  </data>
+  <data name="Claim" xml:space="preserve">
+    <value>Please enter the Claim Number</value>
+  </data>
+  <data name="ClaimCorrect" xml:space="preserve">
+    <value>Please enter Claim Number in 12 digits</value>
+  </data>
+  <data name="ClaimSearch" xml:space="preserve">
+    <value>Please select a Member Name</value>
+  </data>
+  <data name="Classification" xml:space="preserve">
+    <value>Please enter the Classification</value>
+  </data>
+  <data name="cmpReEnterAccNum" xml:space="preserve">
+    <value>Account Number confirmation unsuccessful.  Please verify Account Number entries.</value>
+  </data>
+  <data name="cmpReEnterRouNum" xml:space="preserve">
+    <value>Routing Number confirmation unsuccessful.  Please verify Routing Number entries.</value>
+  </data>
+  <data name="cobpolicy" xml:space="preserve">
+    <value>Please select the COB Policy type</value>
+  </data>
+  <data name="Comments" xml:space="preserve">
+    <value>Please enter the Comments</value>
+  </data>
+  <data name="companyname" xml:space="preserve">
+    <value>Please enter Company Name in characters</value>
+  </data>
+  <data name="companyphnum" xml:space="preserve">
+    <value>Please enter correct Phone number(000-000-0000)</value>
+  </data>
+  <data name="CompanyPhone" xml:space="preserve">
+    <value>Company Phone number numeric digits only.</value>
+  </data>
+  <data name="completedate" xml:space="preserve">
+    <value>Please check the Complete Date</value>
+  </data>
+  <data name="ConfirmNewPassword" xml:space="preserve">
+    <value>Confirm New Password is required.</value>
+  </data>
+  <data name="ContactAdmin" xml:space="preserve">
+    <value>Please contact Administrator</value>
+  </data>
+  <data name="Content" xml:space="preserve">
+    <value>As a one-stop-shop for your employee's benefits administration, we offer premier customer service, quick payment of health claims, and a full range of benefit and plan types.  Plan administrators are readily available to assist you with any of your benefit needs.
+</value>
+  </data>
+  <data name="Content1" xml:space="preserve">
+    <value>Our extensive product and service offerings give Orchestrate HR an advantage over other benefits providers.</value>
+  </data>
+  <data name="CorrectFromDate" xml:space="preserve">
+    <value>Please check the From Date</value>
+  </data>
+  <data name="CorrectOldPassword" xml:space="preserve">
+    <value>Please enter the correct Old Password</value>
+  </data>
+  <data name="CorrectPwd" xml:space="preserve">
+    <value>Password is changed</value>
+  </data>
+  <data name="CorrectRate" xml:space="preserve">
+    <value>Please enter the correct Rate Amount</value>
+  </data>
+  <data name="CorrectToDate" xml:space="preserve">
+    <value>To Date must be greater than From Date</value>
+  </data>
+  <data name="CorrectUnit" xml:space="preserve">
+    <value>Please enter the correct Unit Amount</value>
+  </data>
+  <data name="costcenter" xml:space="preserve">
+    <value>Please select one cost</value>
+  </data>
+  <data name="CostCenterErr" xml:space="preserve">
+    <value>Please select Cost Center</value>
+  </data>
+  <data name="costcenterupdate" xml:space="preserve">
+    <value>Cost Center updated.</value>
+  </data>
+  <data name="Country" xml:space="preserve">
+    <value>Please select a Country</value>
+  </data>
+  <data name="CountryorCitizen" xml:space="preserve">
+    <value>Please enter the Country or Citizen</value>
+  </data>
+  <data name="CountyName" xml:space="preserve">
+    <value>Please select the County Name</value>
+  </data>
+  <data name="CourseName" xml:space="preserve">
+    <value>Please enter the Course Name</value>
+  </data>
+  <data name="Coverages" xml:space="preserve">
+    <value>Please select the Coverages</value>
+  </data>
+  <data name="credential" xml:space="preserve">
+    <value>Please enter the Credentials</value>
+  </data>
+  <data name="credentials" xml:space="preserve">
+    <value>Please enter Credentials in characters</value>
+  </data>
+  <data name="DashesSSN" xml:space="preserve">
+    <value>No dashes allowed and should be 9 digits numeric</value>
+  </data>
+  <data name="DateBirth" xml:space="preserve">
+    <value>Birth Date cannot be future Date</value>
+  </data>
+  <data name="Datecomplete" xml:space="preserve">
+    <value>Please enter the Complete Date</value>
+  </data>
+  <data name="DateCompleted" xml:space="preserve">
+    <value>Please enter the Date Completed</value>
+  </data>
+  <data name="DateFormat" xml:space="preserve">
+    <value>Please enter the Date in this format (MM-DD-YYYY)</value>
+  </data>
+  <data name="datefrom" xml:space="preserve">
+    <value>Please enter the From Date</value>
+  </data>
+  <data name="datelook" xml:space="preserve">
+    <value>Please enter the Date in this format (MM-DD-YYYY)</value>
+  </data>
+  <data name="DateOfBirth" xml:space="preserve">
+    <value>Please enter Birth Date</value>
+  </data>
+  <data name="dateto" xml:space="preserve">
+    <value>Please enter the To Date</value>
+  </data>
+  <data name="Deduction" xml:space="preserve">
+    <value>Please select Deduction</value>
+  </data>
+  <data name="DeductionPriority" xml:space="preserve">
+    <value>Please enter Deduction Priority in positive number</value>
+  </data>
+  <data name="deductionsave" xml:space="preserve">
+    <value>Deduction has been saved</value>
+  </data>
+  <data name="department" xml:space="preserve">
+    <value>Please select the Department</value>
+  </data>
+  <data name="departupdate" xml:space="preserve">
+    <value>Department updated</value>
+  </data>
+  <data name="DepenAdded" xml:space="preserve">
+    <value>Dependent added for the coverage</value>
+  </data>
+  <data name="DepenAlreadyAdded" xml:space="preserve">
+    <value>The Dependent information already added</value>
+  </data>
+  <data name="DepositAmount" xml:space="preserve">
+    <value>Please enter the correct Distribution Amount</value>
+  </data>
+  <data name="DepositAmt" xml:space="preserve">
+    <value>Please enter Distribution Amount in correct format</value>
+  </data>
+  <data name="DepositDistPer" xml:space="preserve">
+    <value>Either enter Distribution Amount or Distribution Percent</value>
+  </data>
+  <data name="DepositType" xml:space="preserve">
+    <value>Please select the Deposit To Type</value>
+  </data>
+  <data name="Description" xml:space="preserve">
+    <value>Please enter Description</value>
+  </data>
+  <data name="DisplayBills" xml:space="preserve">
+    <value>Please select the Bill report format</value>
+  </data>
+  <data name="DisplaysPeriod" xml:space="preserve">
+    <value>Please select a Period</value>
+  </data>
+  <data name="DistPer" xml:space="preserve">
+    <value>Please enter Distribution Percent in correct format</value>
+  </data>
+  <data name="DistSeq" xml:space="preserve">
+    <value>Please enter the Distribution Sequence</value>
+  </data>
+  <data name="DistSeqErr" xml:space="preserve">
+    <value>Distribution Sequence cannot be characters</value>
+  </data>
+  <data name="Earningalreadyadd" xml:space="preserve">
+    <value>Earnings already added</value>
+  </data>
+  <data name="Earninginsert" xml:space="preserve">
+    <value>Earning has been added</value>
+  </data>
+  <data name="Earnings" xml:space="preserve">
+    <value>Please select  Earnings</value>
+  </data>
+  <data name="EarningSelect" xml:space="preserve">
+    <value>Please select one Earnings</value>
+  </data>
+  <data name="Earningupdate" xml:space="preserve">
+    <value>Earning has been update</value>
+  </data>
+  <data name="EDUAlreadyexits" xml:space="preserve">
+    <value>Already exists</value>
+  </data>
+  <data name="Education" xml:space="preserve">
+    <value>Please select Education</value>
+  </data>
+  <data name="EEAmount" xml:space="preserve">
+    <value>Please enter EE Amount</value>
+  </data>
+  <data name="EElmtamt" xml:space="preserve">
+    <value>Please enter EE Limit Amount</value>
+  </data>
+  <data name="EELmtAmtCorrect" xml:space="preserve">
+    <value>Please enter EE Limit Amount  in positive number</value>
+  </data>
+  <data name="EElmtfrq" xml:space="preserve">
+    <value>Please select EE Limit Frequency</value>
+  </data>
+  <data name="EELmtPercent" xml:space="preserve">
+    <value>Please enter EE Limit Percent</value>
+  </data>
+  <data name="EEPercent" xml:space="preserve">
+    <value>Please enter EE Percentage</value>
+  </data>
+  <data name="EffDate" xml:space="preserve">
+    <value>Please enter Effective Date</value>
+  </data>
+  <data name="EffDate1" xml:space="preserve">
+    <value>Please enter the Effective Date in this format (MM-DD-YYYY)</value>
+  </data>
+  <data name="EffDateCorrect" xml:space="preserve">
+    <value>Please enter Eff Date in this format (MM-DD-YYYY)</value>
+  </data>
+  <data name="EffectiveDateCheck" xml:space="preserve">
+    <value>Please check the Effective Date</value>
+  </data>
+  <data name="eicfedfilling" xml:space="preserve">
+    <value>Please select EIC Filing Status</value>
+  </data>
+  <data name="EmailAddress" xml:space="preserve">
+    <value>Please enter a correct Mail Address</value>
+  </data>
+  <data name="EmgContactName" xml:space="preserve">
+    <value>Please enter the Emergency Contact Person Name</value>
+  </data>
+  <data name="Empaddnext" xml:space="preserve">
+    <value>Please fill the (*) required details</value>
+  </data>
+  <data name="Empdaterequired" xml:space="preserve">
+    <value>Please enter Employment Date</value>
+  </data>
+  <data name="EmployeeContent" xml:space="preserve">
+    <value> - EDH gives you access to
+ personalized health information, as well 
+as  answer  to  your  important  health 
+question</value>
+  </data>
+  <data name="EmployeeHome1" xml:space="preserve">
+    <value>Welcome</value>
+  </data>
+  <data name="EmployeeHome2" xml:space="preserve">
+    <value>You have logged into your Employee HRIS  for</value>
+  </data>
+  <data name="EmployeeHome3" xml:space="preserve">
+    <value>The Menu on the left allows you to access other details.</value>
+  </data>
+  <data name="EmployerContent" xml:space="preserve">
+    <value> - Please click here to access portal.</value>
+  </data>
+  <data name="Emppayinfo" xml:space="preserve">
+    <value>Employee Payroll Information must be added before HR Information can be entered.</value>
+  </data>
+  <data name="EmpResetPwd" xml:space="preserve">
+    <value>Please select a User</value>
+  </data>
+  <data name="EmptyRate" xml:space="preserve">
+    <value>Please enter the Rate Amount</value>
+  </data>
+  <data name="EmptyStateOrLocalGridview" xml:space="preserve">
+    <value>No Tax found</value>
+  </data>
+  <data name="EmptyUnit" xml:space="preserve">
+    <value>Please enter the Unit amount</value>
+  </data>
+  <data name="EndDate" xml:space="preserve">
+    <value>End date is not allowed without Effective Date </value>
+  </data>
+  <data name="Enrollmentdate" xml:space="preserve">
+    <value>Please enter the Enrollment date</value>
+  </data>
+  <data name="EnterItemName" xml:space="preserve">
+    <value>Please enter Item Name</value>
+  </data>
+  <data name="ERAmount" xml:space="preserve">
+    <value>Please enter ER Amount </value>
+  </data>
+  <data name="ERAmountNumber" xml:space="preserve">
+    <value>Please enter ER Amount in positive number</value>
+  </data>
+  <data name="ERAmt" xml:space="preserve">
+    <value>Please enter ER Amount</value>
+  </data>
+  <data name="ERLmtAmount" xml:space="preserve">
+    <value>Please enter ER Limit Amount in 10 integer value or two decimal value</value>
+  </data>
+  <data name="ERlmtamt" xml:space="preserve">
+    <value>Please enter ER Limit Amount</value>
+  </data>
+  <data name="ERLmtAmtCorrect" xml:space="preserve">
+    <value>Please enter ER Limit Amount in positive number</value>
+  </data>
+  <data name="ERlmtfrq" xml:space="preserve">
+    <value>Please select ER Limit Frequency</value>
+  </data>
+  <data name="ERLmtPercent" xml:space="preserve">
+    <value>Please enter ER Limit Percent</value>
+  </data>
+  <data name="ERPercent" xml:space="preserve">
+    <value>Please enter ER Percent</value>
+  </data>
+  <data name="ERPercentNumber" xml:space="preserve">
+    <value>Please enter the ER Percentage within range of 0 to 100</value>
+  </data>
+  <data name="ERPerent" xml:space="preserve">
+    <value>Please enter ER Percent </value>
+  </data>
+  <data name="EventsDate" xml:space="preserve">
+    <value>Please enter the Events Date</value>
+  </data>
+  <data name="EventsType" xml:space="preserve">
+    <value>Please select the Events Type</value>
+  </data>
+  <data name="EventTypes" xml:space="preserve">
+    <value>Please enter the Event Type</value>
+  </data>
+  <data name="exemption" xml:space="preserve">
+    <value>Please enter exemptions</value>
+  </data>
+  <data name="exemptionrev" xml:space="preserve">
+    <value>Please enter Exemptions in  numeric value</value>
+  </data>
+  <data name="ExpDate" xml:space="preserve">
+    <value>Please enter Expiration Date greater than Date Completed </value>
+  </data>
+  <data name="ExpirationDate" xml:space="preserve">
+    <value>Please enter the Expiration Date</value>
+  </data>
+  <data name="FedFillAmtPer" xml:space="preserve">
+    <value>Please enter either Additional Amount or Additional Percent</value>
+  </data>
+  <data name="fedfilling" xml:space="preserve">
+    <value>Please select the Federal Filing Status</value>
+  </data>
+  <data name="FillingStatus" xml:space="preserve">
+    <value>Please select Filing status</value>
+  </data>
+  <data name="FirstName" xml:space="preserve">
+    <value>Please enter First Name</value>
+  </data>
+  <data name="FromDate" xml:space="preserve">
+    <value>Please enter From Date</value>
+  </data>
+  <data name="fulltime" xml:space="preserve">
+    <value>Please enter the Full Time equivalent</value>
+  </data>
+  <data name="fulltimevalue" xml:space="preserve">
+    <value>Please enter correct Full Time</value>
+  </data>
+  <data name="GarnishError" xml:space="preserve">
+    <value>Please enter Garnishment Minimum wage in 10 integer value or decimal value </value>
+  </data>
+  <data name="GarnishMinWage" xml:space="preserve">
+    <value>Please enter Garnishment Minimum Wage in positive number</value>
+  </data>
+  <data name="GarnishPriority" xml:space="preserve">
+    <value>Please enter Garnishment Priority in numeric</value>
+  </data>
+  <data name="GarnisPriority" xml:space="preserve">
+    <value>Please enter the Garnishment Priority</value>
+  </data>
+  <data name="Gender" xml:space="preserve">
+    <value>Please select the Gender</value>
+  </data>
+  <data name="GPA" xml:space="preserve">
+    <value>Please enter numeric value for GPA</value>
+  </data>
+  <data name="GPAscore" xml:space="preserve">
+    <value>Please enter value for GPA</value>
+  </data>
+  <data name="Grade" xml:space="preserve">
+    <value>Please enter the Grade</value>
+  </data>
+  <data name="GrossEarnings" xml:space="preserve">
+    <value>Gross Earnings</value>
+  </data>
+  <data name="GroupLocation" xml:space="preserve">
+    <value>Please select the Group and Locations</value>
+  </data>
+  <data name="groupnumber" xml:space="preserve">
+    <value>Please enter Group Number in numeric value</value>
+  </data>
+  <data name="height_feet" xml:space="preserve">
+    <value>Please enter the Height in feet</value>
+  </data>
+  <data name="height_inches" xml:space="preserve">
+    <value>Please enter the Height in inches</value>
+  </data>
+  <data name="Hello" xml:space="preserve">
+    <value>Hello</value>
+  </data>
+  <data name="HelpDesk" xml:space="preserve">
+    <value>Access the online Help desk by</value>
+  </data>
+  <data name="hiredate" xml:space="preserve">
+    <value>Please check the Hire Date</value>
+  </data>
+  <data name="HomePhone" xml:space="preserve">
+    <value>Please enter a correct Home Phone Number</value>
+  </data>
+  <data name="Hour" xml:space="preserve">
+    <value>Please enter the correct Hour</value>
+  </data>
+  <data name="HourRate" xml:space="preserve">
+    <value>Please enter the correct Hour Rate</value>
+  </data>
+  <data name="hours" xml:space="preserve">
+    <value>Please enter the Hours</value>
+  </data>
+  <data name="HoursFormat" xml:space="preserve">
+    <value>Please enter the numeric Hours</value>
+  </data>
+  <data name="InternationalFlag" xml:space="preserve">
+    <value>Please select the International Student Flag</value>
+  </data>
+  <data name="InvalidLoginType" xml:space="preserve">
+    <value>Invalid Login type</value>
+  </data>
+  <data name="InvalidPwd" xml:space="preserve">
+    <value>Invalid Password</value>
+  </data>
+  <data name="InvalidRole" xml:space="preserve">
+    <value>Please enter the Proper login</value>
+  </data>
+  <data name="InvalidUserIDPwd" xml:space="preserve">
+    <value>Invalid User ID/ Password. Your account will be locked out after 3 incorrect attempts.</value>
+  </data>
+  <data name="InvalidUserName" xml:space="preserve">
+    <value>Invalid User ID</value>
+  </data>
+  <data name="ItemName" xml:space="preserve">
+    <value>Please enter Item Name</value>
+  </data>
+  <data name="JobCode" xml:space="preserve">
+    <value>Please select the Job Code</value>
+  </data>
+  <data name="jobdescription" xml:space="preserve">
+    <value>Please enter the Job Description</value>
+  </data>
+  <data name="LastName" xml:space="preserve">
+    <value>Please enter Last Name</value>
+  </data>
+  <data name="Location" xml:space="preserve">
+    <value>Location Name is required</value>
+  </data>
+  <data name="LoginError" xml:space="preserve">
+    <value>Please enter User ID and Password</value>
+  </data>
+  <data name="MajorSub" xml:space="preserve">
+    <value>Please enter Major Subject</value>
+  </data>
+  <data name="Manager" xml:space="preserve">
+    <value>Please enter Manager Name in characters</value>
+  </data>
+  <data name="MartialStatus" xml:space="preserve">
+    <value>Please select the Marital Status</value>
+  </data>
+  <data name="Match" xml:space="preserve">
+    <value>Please select Match</value>
+  </data>
+  <data name="MatchPwd" xml:space="preserve">
+    <value>The Confirm New Password must match the New Password entry.</value>
+  </data>
+  <data name="medicareinsert" xml:space="preserve">
+    <value>Medicare has been added</value>
+  </data>
+  <data name="Medicareselect" xml:space="preserve">
+    <value>Please choose Medicare</value>
+  </data>
+  <data name="Member" xml:space="preserve">
+    <value>Please select one Member</value>
+  </data>
+  <data name="Minwage" xml:space="preserve">
+    <value>Please enter the Garnish Minimum Wage</value>
+  </data>
+  <data name="MobilePhone" xml:space="preserve">
+    <value>Please enter the correct Mobile Phone number</value>
+  </data>
+  <data name="MsgDeposit" xml:space="preserve">
+    <value>Values has been inserted</value>
+  </data>
+  <data name="MTD" xml:space="preserve">
+    <value>Please enter the Month to Date</value>
+  </data>
+  <data name="MTDNo" xml:space="preserve">
+    <value>Please enter the correct Month to Date</value>
+  </data>
+  <data name="Name" xml:space="preserve">
+    <value>Please select the employee Name</value>
+  </data>
+  <data name="nameofinsure" xml:space="preserve">
+    <value>Please enter Name of the Insured in characters</value>
+  </data>
+  <data name="NetEff" xml:space="preserve">
+    <value>Please enter the Network EffectiveDate</value>
+  </data>
+  <data name="NetPay" xml:space="preserve">
+    <value>Net Pay</value>
+  </data>
+  <data name="NetworkAdd" xml:space="preserve">
+    <value>Network has been added</value>
+  </data>
+  <data name="NetworkSelect" xml:space="preserve">
+    <value>Please select Network</value>
+  </data>
+  <data name="NewPassword" xml:space="preserve">
+    <value>New Password is required.</value>
+  </data>
+  <data name="NextReviewDate" xml:space="preserve">
+    <value>Please enter Next Review Date </value>
+  </data>
+  <data name="NextReviewDatecheck" xml:space="preserve">
+    <value>Next Review Date must be greater than Review Date</value>
+  </data>
+  <data name="Nickname" xml:space="preserve">
+    <value>Please enter the Nick Name</value>
+  </data>
+  <data name="NoAddress" xml:space="preserve">
+    <value>Not found</value>
+  </data>
+  <data name="NoBalancesFound" xml:space="preserve">
+    <value>No Balances found</value>
+  </data>
+  <data name="NoBeneficiaries" xml:space="preserve">
+    <value>No Beneficiaries found</value>
+  </data>
+  <data name="nobills" xml:space="preserve">
+    <value>No Bill found</value>
+  </data>
+  <data name="NoBillsFound" xml:space="preserve">
+    <value>No Bills found</value>
+  </data>
+  <data name="NoCCC" xml:space="preserve">
+    <value>No CCC record found.</value>
+  </data>
+  <data name="NoCCCFound" xml:space="preserve">
+    <value>No CCC found</value>
+  </data>
+  <data name="NoClaims" xml:space="preserve">
+    <value>No Claims found</value>
+  </data>
+  <data name="NoCOBFound" xml:space="preserve">
+    <value>No COB found</value>
+  </data>
+  <data name="NoComRecFound" xml:space="preserve">
+    <value>No Company Property record found</value>
+  </data>
+  <data name="NoCoverage" xml:space="preserve">
+    <value>No Coverage records found</value>
+  </data>
+  <data name="NoDeduction" xml:space="preserve">
+    <value>Deduction not found</value>
+  </data>
+  <data name="NoDependent" xml:space="preserve">
+    <value>No Dependent records found</value>
+  </data>
+  <data name="NoEarnings" xml:space="preserve">
+    <value>No Earnings found</value>
+  </data>
+  <data name="NoLinks" xml:space="preserve">
+    <value>No documents found</value>
+  </data>
+  <data name="NoMedicare" xml:space="preserve">
+    <value>No Medicare found</value>
+  </data>
+  <data name="NoMorePlan" xml:space="preserve">
+    <value>No more plans to add</value>
+  </data>
+  <data name="NoNetworks" xml:space="preserve">
+    <value> No Networks found</value>
+  </data>
+  <data name="NoRates" xml:space="preserve">
+    <value>No more rates available to add</value>
+  </data>
+  <data name="NoRecordsFound" xml:space="preserve">
+    <value>No records found</value>
+  </data>
+  <data name="NoTimePunche" xml:space="preserve">
+    <value>No Time punche</value>
+  </data>
+  <data name="NoUnits" xml:space="preserve">
+    <value>No more earnings available to add</value>
+  </data>
+  <data name="Number" xml:space="preserve">
+    <value>Please enter numeric value</value>
+  </data>
+  <data name="ParameterValue" xml:space="preserve">
+    <value>Select Parameter Value</value>
+  </data>
+  <data name="Password" xml:space="preserve">
+    <value>Password is required.</value>
+  </data>
+  <data name="paycycle" xml:space="preserve">
+    <value>Please select Pay Cycle</value>
+  </data>
+  <data name="PayDate" xml:space="preserve">
+    <value>Pay Date</value>
+  </data>
+  <data name="PayeeFirstName" xml:space="preserve">
+    <value>Please enter the Payee Short Name</value>
+  </data>
+  <data name="PayeeLastName" xml:space="preserve">
+    <value>Please enter the Payee Full  Name</value>
+  </data>
+  <data name="payroll" xml:space="preserve">
+    <value>Please enter the Employee Payroll Information</value>
+  </data>
+  <data name="PayrollBeginDate" xml:space="preserve">
+    <value>Please enter the Payroll Begin Date</value>
+  </data>
+  <data name="PayrollBeginDateFormat" xml:space="preserve">
+    <value>Please enter the Payroll Begin Date in this format (MM/DD/YYYY)</value>
+  </data>
+  <data name="PayrollCheckDate" xml:space="preserve">
+    <value>Please enter the Payroll Check Date</value>
+  </data>
+  <data name="PayrollCheckDateFormat" xml:space="preserve">
+    <value>Please enter the Payroll Check Date in this format (MM/DD/YYYY)</value>
+  </data>
+  <data name="PayrollDesc" xml:space="preserve">
+    <value>Please fill the Payroll Description</value>
+  </data>
+  <data name="PayrollEndDate" xml:space="preserve">
+    <value>Please enter the Payroll End Date</value>
+  </data>
+  <data name="PayrollEndDateFormat" xml:space="preserve">
+    <value>Please enter the Payroll End Date in this format (MM/DD/YYYY)</value>
+  </data>
+  <data name="PayrollName" xml:space="preserve">
+    <value>Please select the Payroll Cycle Name</value>
+  </data>
+  <data name="PayrollProcessDate" xml:space="preserve">
+    <value>Please enter the Payroll Process Date</value>
+  </data>
+  <data name="PayrollProcessDateFormat" xml:space="preserve">
+    <value>Please enter the Payroll Processs Date in this format (MM/DD/YYYY)</value>
+  </data>
+  <data name="PayrollRports" xml:space="preserve">
+    <value>No Payroll records found</value>
+  </data>
+  <data name="PayrollSchedule" xml:space="preserve">
+    <value>Please choose any one of the Payroll Schedule</value>
+  </data>
+  <data name="paytype" xml:space="preserve">
+    <value>Please select Pay Type</value>
+  </data>
+  <data name="Percent" xml:space="preserve">
+    <value>Please enter Percentage</value>
+  </data>
+  <data name="Percentage" xml:space="preserve">
+    <value>Please enter numeric percentage</value>
+  </data>
+  <data name="Percentage1" xml:space="preserve">
+    <value>Please enter numeric percentage</value>
+  </data>
+  <data name="PercentNumber" xml:space="preserve">
+    <value>Please enter the Percentage within range of 0 to 100</value>
+  </data>
+  <data name="PlanType" xml:space="preserve">
+    <value>Please select the Plan Type</value>
+  </data>
+  <data name="PlanUpdate" xml:space="preserve">
+    <value>Plan has been updated</value>
+  </data>
+  <data name="PoweredBy" xml:space="preserve">
+    <value>One Stop Portal powered by BlueOcean</value>
+  </data>
+  <data name="PwdCharSize" xml:space="preserve">
+    <value>The Password should be minimum 6 characters and maximum 16 characters</value>
+  </data>
+  <data name="PwdCheck" xml:space="preserve">
+    <value>Please enter Password</value>
+  </data>
+  <data name="Rate" xml:space="preserve">
+    <value>Please select the Rate</value>
+  </data>
+  <data name="RateDelete" xml:space="preserve">
+    <value>Rate deleted</value>
+  </data>
+  <data name="RateUpdate" xml:space="preserve">
+    <value>Rate updated</value>
+  </data>
+  <data name="Rating" xml:space="preserve">
+    <value>Please select Rating</value>
+  </data>
+  <data name="ReEnterAccNum" xml:space="preserve">
+    <value>Please re-enter Account Number.</value>
+  </data>
+  <data name="ReEnterRouNum" xml:space="preserve">
+    <value>Please re-enter Routing Number.</value>
+  </data>
+  <data name="Reference" xml:space="preserve">
+    <value>Please enter the Reference</value>
+  </data>
+  <data name="Regarding" xml:space="preserve">
+    <value>Please enter the Regarding</value>
+  </data>
+  <data name="relationship" xml:space="preserve">
+    <value>Please select the Relationship</value>
+  </data>
+  <data name="relationShipName" xml:space="preserve">
+    <value>Please enter the Relationship</value>
+  </data>
+  <data name="result" xml:space="preserve">
+    <value>Please enter the Result</value>
+  </data>
+  <data name="results" xml:space="preserve">
+    <value>Please enter Result as characters</value>
+  </data>
+  <data name="ReturnDateCorrect" xml:space="preserve">
+    <value>Please enter Return Date in this format (MM-DD-YYYY)</value>
+  </data>
+  <data name="ReviewDate" xml:space="preserve">
+    <value>Please enter Review Date</value>
+  </data>
+  <data name="ReviewType" xml:space="preserve">
+    <value>Please select Review Type</value>
+  </data>
+  <data name="RoutingNum" xml:space="preserve">
+    <value>Please enter the Routing Number</value>
+  </data>
+  <data name="Salary" xml:space="preserve">
+    <value>Please enter the correct Salary</value>
+  </data>
+  <data name="SameSSN" xml:space="preserve">
+    <value>A person already exists in Blueocean with this SSN, please contact Customer Service to add this person to your company.</value>
+  </data>
+  <data name="SearchCount1of2" xml:space="preserve">
+    <value>Your search returned</value>
+  </data>
+  <data name="SearchCount2of2" xml:space="preserve">
+    <value>record(s).</value>
+  </data>
+  <data name="SearchResult" xml:space="preserve">
+    <value>Claim Search Result</value>
+  </data>
+  <data name="SelectEmp" xml:space="preserve">
+    <value>Please select atleast one employee</value>
+  </data>
+  <data name="SelectEmployee" xml:space="preserve">
+    <value>Please choose an employee from below to continue</value>
+  </data>
+  <data name="selectGroup" xml:space="preserve">
+    <value>Please choose the group</value>
+  </data>
+  <data name="SelectPlan" xml:space="preserve">
+    <value>Please choose one plan</value>
+  </data>
+  <data name="SelectStudent" xml:space="preserve">
+    <value>Please choose a student from below to continue</value>
+  </data>
+  <data name="SkillRating" xml:space="preserve">
+    <value>Please select the Skill Rating</value>
+  </data>
+  <data name="SkillType" xml:space="preserve">
+    <value>Please select the Skill Type</value>
+  </data>
+  <data name="SSN" xml:space="preserve">
+    <value>Social Security Number required</value>
+  </data>
+  <data name="SSNExists" xml:space="preserve">
+    <value>SSN already exists</value>
+  </data>
+  <data name="SSNInvalid" xml:space="preserve">
+    <value>Please enter the correct SSN</value>
+  </data>
+  <data name="State" xml:space="preserve">
+    <value>Please select the State</value>
+  </data>
+  <data name="stateClacMethod" xml:space="preserve">
+    <value>Please select the State Calculation Method</value>
+  </data>
+  <data name="StateEnter" xml:space="preserve">
+    <value>Please enter the State Code</value>
+  </data>
+  <data name="StateOrLocalDelete" xml:space="preserve">
+    <value>Record has been deleted.</value>
+  </data>
+  <data name="String" xml:space="preserve">
+    <value>Garnispriority Please Enter the GarnisPriority</value>
+  </data>
+  <data name="String1" xml:space="preserve">
+    <value>Rating</value>
+  </data>
+  <data name="String2" xml:space="preserve">
+    <value>ReviewDate</value>
+  </data>
+  <data name="String3" xml:space="preserve">
+    <value>ReviewType</value>
+  </data>
+  <data name="Subscriber" xml:space="preserve">
+    <value>, as a subscriber, you may access your own records and those of your covered dependents.  You can view claims for all dependent children, in order to view your covered spouse’s claims, you will need to complete a HIPAA form (located under Forms and Documents).  Allow 24 - 48 hours once form is submitted to Orchestrate HR.</value>
+  </data>
+  <data name="Summary" xml:space="preserve">
+    <value> For claim summary information, please select the member on whose behalf you would like to search and claim search range-You may choose the claim type and claim status to further narrow your search. To begin your search, click on search button after filling in required details.</value>
+  </data>
+  <data name="TaxLocationid" xml:space="preserve">
+    <value>Please select the Tax Location ID</value>
+  </data>
+  <data name="TechSupportContent" xml:space="preserve">
+    <value>For questions on or help using this website,  
+Please e-mail</value>
+  </data>
+  <data name="TermDate" xml:space="preserve">
+    <value>Please enter the Term Date in this format (MM-DD-YYYY)</value>
+  </data>
+  <data name="TermDateCheck" xml:space="preserve">
+    <value>Please enter End Date greater than Effective Date</value>
+  </data>
+  <data name="Termdateselect" xml:space="preserve">
+    <value>Please enter the correct Termination Date</value>
+  </data>
+  <data name="testName" xml:space="preserve">
+    <value>Please enter Test Name as characters</value>
+  </data>
+  <data name="testresult" xml:space="preserve">
+    <value>Please enter the Test Name</value>
+  </data>
+  <data name="ToDate" xml:space="preserve">
+    <value>Please enter the correct To Date</value>
+  </data>
+  <data name="UIDLock" xml:space="preserve">
+    <value>Login access denied.  Please contact Administrator.</value>
+  </data>
+  <data name="Unit" xml:space="preserve">
+    <value>Please select the Units</value>
+  </data>
+  <data name="unitamount" xml:space="preserve">
+    <value>Please enter the Amount</value>
+  </data>
+  <data name="UnitDelete" xml:space="preserve">
+    <value>Unit deleted</value>
+  </data>
+  <data name="Units" xml:space="preserve">
+    <value>Please enter the Units</value>
+  </data>
+  <data name="UnitUpdate" xml:space="preserve">
+    <value>Unit updated</value>
+  </data>
+  <data name="UpdatedStateOrLocal" xml:space="preserve">
+    <value>Changes has been updated successfully</value>
+  </data>
+  <data name="ValidationSummaryHeader" xml:space="preserve">
+    <value>An error occurred</value>
+  </data>
+  <data name="weight_lbs" xml:space="preserve">
+    <value>Please enter the Weight in LBS</value>
+  </data>
+  <data name="WorkPhone" xml:space="preserve">
+    <value>Please enter the Work Phone number</value>
+  </data>
+  <data name="worksite" xml:space="preserve">
+    <value>Please select the Work Site</value>
+  </data>
+  <data name="worksiteupdate" xml:space="preserve">
+    <value>Worksite updated</value>
+  </data>
+  <data name="YTD" xml:space="preserve">
+    <value>Please enter the Year to Date</value>
+  </data>
+  <data name="YTDNo" xml:space="preserve">
+    <value>Please enter the correct Year to Date</value>
+  </data>
+  <data name="Zip" xml:space="preserve">
+    <value>Please enter the Zip Code</value>
+  </data>
+  <data name="ZipCodeErr" xml:space="preserve">
+    <value>Please enter the correct Zip Code</value>
+  </data>
+</root>
